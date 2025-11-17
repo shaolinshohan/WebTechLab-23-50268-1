@@ -1,0 +1,37 @@
+body {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    width: 380px;
+    background: #d7e7f5;
+    padding: 30px;
+    border: 2px solid #8ca4b8;
+    margin: 80px auto;
+}
+
+.form-container label {
+    font-size: 18px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border: 2px solid #9bb1c6;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-container button {
+    padding: 10px 25px;
+    font-size: 17px;
+    border: 2px solid #6c7a89;
+    background: #eef3f7;
+    cursor: pointer;
+    border-radius: 6px;
+    float: right;
+}
