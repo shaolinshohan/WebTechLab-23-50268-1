@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Two Articles — Soft Green Comment System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="article">
+    <h1>Sheikh Hasina Sentenced to Death in Crimes Against Humanity Case</h1>
+    <p>By Staff Reporter • Dhaka, November 17, 2025</p>
+    <p>
+      A special tribunal in Bangladesh has sentenced former Prime Minister Sheikh Hasina to death in absentia,
+       after finding her guilty of crimes against humanity tied to last year’s mass student-led uprising.
+    </p>
+  </div>
+
+  <div class="comments-wrap">
+
+    <div class="comments-header">
+      <div>
+        <div class="stat">Comments: <span id="totalComments1">0</span></div>
+        <div class="stat">Average Rating: <span id="avgRating1">N/A</span></div>
+      </div>
+    </div>
+
+    <form id="commentForm1" class="comment-form" novalidate>
+      <div>
+        <label>Name *</label>
+        <input type="text" id="name1" maxlength="50" required>
+        <div class="error" id="nameError1"></div>
+      </div>
+
+      <div>
+        <label>Rating (Optional)</label>
+        <div id="rating1" class="stars">
+          <span class="star" data-value="1">☆</span>
+          <span class="star" data-value="2">☆</span>
+          <span class="star" data-value="3">☆</span>
+          <span class="star" data-value="4">☆</span>
+          <span class="star" data-value="5">☆</span>
+        </div>
+      </div>
+
+      <div class="full-row">
+        <label>Email (Optional)</label>
+        <input type="email" id="email1">
+        <div class="error" id="emailError1"></div>
+      </div>
+
+      <div class="full-row">
+        <label>Comment *</label>
+        <textarea id="commentText1" minlength="10" maxlength="500" required></textarea>
+        <div class="error" id="commentError1"></div>
+      </div>
+
+      <div class="full-row">
+        <button type="submit">Post Comment</button>
+      </div>
+    </form>
+
+    <div id="commentsList1" class="comments-list"></div>
+  </div>
+
+  <div class="article">
+    <h1>Economic Discussions Heat Up Ahead of National Budget</h1>
+    <p>By Senior Correspondent • Nov 17, 2025</p>
+    <p>
+      With the national budget approaching, economic analysts and citizens alike are debating key
+      issues such as inflation, development spending, and foreign investment.
+    </p>
+  </div>
+
+
+  <div class="comments-wrap">
+
+    <div class="comments-header">
+      <div>
+        <div class="stat">Comments: <span id="totalComments2">0</span></div>
+        <div class="stat">Average Rating: <span id="avgRating2">N/A</span></div>
+      </div>
+    </div>
+
+    <form id="commentForm2" class="comment-form" novalidate>
+      <div>
+        <label>Name *</label>
+        <input type="text" id="name2" maxlength="50" required>
+        <div class="error" id="nameError2"></div>
+      </div>
+
+      <div>
+        <label>Rating (Optional)</label>
+        <div id="rating2" class="stars">
+          <span class="star" data-value="1">☆</span>
+          <span class="star" data-value="2">☆</span>
+          <span class="star" data-value="3">☆</span>
+          <span class="star" data-value="4">☆</span>
+          <span class="star" data-value="5">☆</span>
+        </div>
+      </div>
+
+      <div class="full-row">
+        <label>Email (Optional)</label>
+        <input type="email" id="email2">
+        <div class="error" id="emailError2"></div>
+      </div>
+
+      <div class="full-row">
+        <label>Comment *</label>
+        <textarea id="commentText2" minlength="10" maxlength="500" required></textarea>
+        <div class="error" id="commentError2"></div>
+      </div>
+
+      <div class="full-row">
+        <button type="submit">Post Comment</button>
+      </div>
+    </form>
+
+    <div id="commentsList2" class="comments-list"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
